@@ -7,6 +7,7 @@
 
 @import "reset";
 @import "variables";
+// Syntax highlighting @import is at the bottom of this file
 
 /**************/
 /* BASE RULES */
@@ -14,53 +15,44 @@
 
 html {
   font-size: 100%;
-  background-color: $voidBlack;
-  color-scheme: dark;
 }
 
 body {
-  background-color: $voidBlack;
-  font: 18px/1.6 $helvetica;
-  color: $boneText;
-  -webkit-font-smoothing: antialiased;
+	background: $white;
+  font: 18px/1.4 $helvetica;
+  color: $darkGray;
 }
 
 .container {
   margin: 0 auto;
   max-width: 740px;
-  padding: 0 15px;
+  padding: 0 10px;
   width: 100%;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: $helveticaNeue;
-  color: $paleWhite;
-  font-weight: 700;
-  letter-spacing: 0.03em;
+  color: $darkerGray;
+  font-weight: bold;
 
-  line-height: 1.5;
-  margin: 1.2em 0 15px;
+  line-height: 1.7;
+  margin: 1em 0 15px;
   padding: 0;
 
   @include mobile {
-    line-height: 1.35;
+    line-height: 1.4;
   }
 }
 
 h1 {
   font-size: 30px;
   a {
-    color: $paleWhite;
-    &:hover, &:active {
-      color: $bloodRedHover;
-    }
+    color: inherit;
   }
 }
 
 h2 {
   font-size: 24px;
-  border-bottom: 1px solid $borderIron;
-  padding-bottom: 6px;
 }
 
 h3 {
@@ -69,34 +61,29 @@ h3 {
 
 h4 {
   font-size: 18px;
-  color: $ashMuted;
+  color: $gray;
 }
 
 p {
-  margin: 16px 0;
-  color: $boneText;
+  margin: 15px 0;
 }
 
 a {
-  color: $bloodRed;
+  color: $blue;
   text-decoration: none;
-  cursor: pointer;
-  transition: color 0.15s ease;
-
+	cursor: pointer;
   &:hover, &:active {
-    color: $bloodRedHover;
-    text-decoration: underline;
+    color: $blue;
   }
 }
 
 ul, ol {
   margin: 15px 0;
   padding-left: 30px;
-  color: $boneText;
 }
 
 ul {
-  list-style-type: square; // Viñetas cuadradas, estética más cruda/underground
+  list-style-type: disc;
 }
 
 ol {
@@ -108,33 +95,19 @@ ol ul, ul ol, ul ul, ol ol {
 }
 
 ul ul, ol ul {
-  list-style-type: disc;
-}
-
-li {
-  margin-bottom: 6px;
+  list-style-type: circle;
 }
 
 em, i {
   font-style: italic;
-  color: $paleWhite;
 }
 
 strong, b {
   font-weight: bold;
-  color: $paleWhite;
-}
-
-hr {
-  border: 0;
-  height: 1px;
-  background: $borderIron;
-  margin: 2em 0;
 }
 
 img {
   max-width: 100%;
-  border: 1px solid $borderIron;
 }
 
 // Fixes images in popup boxes from Google Translate
@@ -143,33 +116,30 @@ img {
 }
 
 .date {
-  font-family: $monospace;
-  font-size: 14px;
-  font-style: normal;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: $ashMuted;
+  font-style: italic;
+  color: $gray;
 }
 
-// Selección de texto estilo fanzine / sangre sobre hueso
+// Specify the color of the selection
 ::-moz-selection {
-  color: $paleWhite;
-  background: $bloodRed;
+  color: $black;
+  background: $lightGray;
 }
 ::selection {
-  color: $paleWhite;
-  background: $bloodRed;
+  color: $black;
+  background: $lightGray;
 }
 
 // Nicolas Gallagher's micro clearfix hack
+// http://nicolasgallagher.com/micro-clearfix-hack/
 .clearfix:before,
 .clearfix:after {
-  content: " ";
-  display: table;
+    content: " ";
+    display: table;
 }
 
 .clearfix:after {
-  clear: both;
+    clear: both;
 }
 
 /*********************/
@@ -181,13 +151,12 @@ img {
 //
 
 .wrapper-masthead {
-  margin-bottom: 45px;
-  background-color: $voidBlack;
+  margin-bottom: 50px;
 }
 
 .masthead {
-  padding: 25px 0;
-  border-bottom: 1px solid $borderIron;
+  padding: 20px 0;
+  border-bottom: 1px solid $lightGray;
 
   @include mobile {
     text-align: center;
@@ -203,13 +172,11 @@ img {
   @include mobile {
     float: none;
     display: block;
-    margin: 0 auto 10px;
+    margin: 0 auto;
   }
 
   img {
-    border-radius: 2px;
-    border: 1px solid $borderIron;
-    filter: contrast(1.05);
+    border-radius: 5px;
   }
 }
 
@@ -225,63 +192,47 @@ img {
 
 .site-name {
   margin: 0;
-  color: $paleWhite;
+  color: $darkGray;
   cursor: pointer;
   font-family: $helveticaNeue;
-  font-weight: 700;
-  font-size: 26px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-
-  a {
-    color: $paleWhite;
-    &:hover {
-      color: $bloodRedHover;
-      text-decoration: none;
-    }
-  }
+  font-weight: 300;
+  font-size: 28px;
+  letter-spacing: 1px;
 }
 
 .site-description {
-  margin: 2px 0 0 0;
-  color: $ashMuted;
-  font-family: $monospace;
-  font-size: 14px;
+  margin: -5px 0 0 0;
+  color: $gray;
+  font-size: 16px;
 
   @include mobile {
-    margin: 5px 0;
+    margin: 3px 0;
   }
 }
 
 nav {
   float: right;
-  margin-top: 23px;
-  font-family: $monospace;
-  font-size: 15px;
-  text-transform: uppercase;
+  margin-top: 23px; // @TODO: Vertically middle align
+  font-family: $helveticaNeue;
+  font-size: 18px;
 
   @include mobile {
     float: none;
-    margin-top: 12px;
+    margin-top: 9px;
     display: block;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   a {
     margin-left: 20px;
-    color: $boneText;
+    color: $darkGray;
     text-align: right;
-    font-weight: 400;
-    letter-spacing: 1.5px;
-
-    &:hover, &:active {
-      color: $bloodRedHover;
-      text-decoration: none;
-    }
+    font-weight: 300;
+    letter-spacing: 1px;
 
     @include mobile {
       margin: 0 10px;
-      color: $boneText;
+      color: $blue;
     }
   }
 }
@@ -291,8 +242,8 @@ nav {
 //
 
 .posts > .post {
-  padding-bottom: 2.2em;
-  border-bottom: 1px solid $borderIron;
+  padding-bottom: 2em;
+  border-bottom: 1px solid $lightGray;
 }
 
 .posts > .post:last-child {
@@ -302,147 +253,37 @@ nav {
 
 .post {
   blockquote {
-    margin: 1.8em 0;
-    border-left: 3px solid $bloodRed;
-    background-color: $surfaceDark;
-    padding: 0.8em 1.2em;
-    color: $ashMuted;
-    font-size: 19px;
+    margin: 1.8em .8em;
+    border-left: 2px solid $gray;
+    padding: 0.1em 1em;
+    color: $gray;
+    font-size: 22px;
     font-style: italic;
-
-    p {
-      margin: 0;
-      color: $boneText;
-    }
-  }
-
-  table {
-    width: 100%;
-    margin: 1.5em 0;
-    border-collapse: collapse;
-    font-size: 16px;
-
-    th, td {
-      padding: 10px 12px;
-      border: 1px solid $borderIron;
-      text-align: left;
-      color: $boneText;
-    }
-
-    th {
-      background-color: $surfaceDark;
-      color: $paleWhite;
-      font-weight: bold;
-      text-transform: uppercase;
-      font-size: 14px;
-      letter-spacing: 1px;
-    }
-
-    tr:nth-child(even) td {
-      background-color: $surfaceDark;
-    }
   }
 
   .comments {
-    margin-top: 20px;
-    padding-top: 15px;
-    border-top: 1px solid $borderIron;
+    margin-top: 10px;
   }
 
   .read-more {
-    display: inline-block;
-    margin-top: 8px;
-    font-family: $monospace;
     text-transform: uppercase;
-    font-size: 13px;
-    letter-spacing: 1.5px;
-    color: $bloodRed;
-    border: 1px solid $borderIron;
-    padding: 5px 12px;
-    background-color: $surfaceDark;
-
-    &:hover {
-      color: $paleWhite;
-      border-color: $bloodRed;
-      background-color: $surfaceRaised;
-      text-decoration: none;
-    }
+    font-size: 15px;
   }
 }
 
-//
-// .footer
-//
-
 .wrapper-footer {
-  margin-top: 60px;
-  border-top: 1px solid $borderIron;
-  border-bottom: 1px solid $borderIron;
-  background-color: $surfaceDark;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background-color: $lightGray;
 }
 
 footer {
-  padding: 25px 0;
+  padding: 20px 0;
   text-align: center;
-  color: $ashMuted;
-  font-size: 14px;
-
-  a {
-    color: $ashMuted;
-    &:hover {
-      color: $bloodRedHover;
-    }
-  }
 }
 
-// Imports finales de Jekyll Now
+// Settled on moving the import of syntax highlighting to the bottom of the CSS
+// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
-
-/**************************************************/
-/* OVERRIDES PARA BLOQUES DE CÓDIGO E ICONOS SVG  */
-/**************************************************/
-
-// Evita que _highlights.scss deje fondos blancos en bloques de código
-pre, code, .highlight {
-  background-color: $surfaceDark !important;
-  color: $boneText !important;
-  font-family: $monospace;
-  font-size: 15px;
-  border-radius: 2px;
-}
-
-code {
-  padding: 2px 6px;
-  border: 1px solid $borderIron;
-}
-
-pre, .highlight {
-  padding: 14px 16px;
-  border: 1px solid $borderIron;
-  overflow-x: auto;
-  margin: 1.5em 0;
-
-  code {
-    border: none;
-    padding: 0;
-  }
-}
-
-// Ajuste de contraste para tokens de código oscuro sobre fondo oscuro
-.highlight .c, .highlight .cm, .highlight .c1, .highlight .cs { color: #7a7a85 !important; }
-.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt { color: #d65d5d !important; }
-.highlight .s, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .s2, .highlight .se, .highlight .sh, .highlight .si, .highlight .sx, .highlight .sr, .highlight .s1, .highlight .ss { color: #a3be8c !important; }
-.highlight .na, .highlight .nb, .highlight .nc, .highlight .no, .highlight .nd, .highlight .ni, .highlight .ne, .highlight .nf, .highlight .nl, .highlight .nn, .highlight .nt, .highlight .nv { color: #e5c07b !important; }
-.highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .il { color: #d19a66 !important; }
-.highlight .o, .highlight .ow, .highlight .p, .highlight .n { color: $boneText !important; }
-
-// Asegura que los iconos SVG del footer (GitHub, RSS, etc.) sean visibles
-.svg-icon {
-  fill: $ashMuted;
-  transition: fill 0.15s ease;
-
-  &:hover {
-    fill: $bloodRedHover;
-  }
-}
