@@ -1,26 +1,22 @@
 //
-// VARIABLES - UNDERGROUND EXTREME METAL DARK THEME
+// VARIABLES
 //
 
-// Accents (Blood / Rust)
-$bloodRed: #b83232;
-$bloodRedHover: #e04848;
+// Colors
+$blue: #4183C4;
 
-// Dark Surfaces & Grays (Ash, Iron, Void)
-$voidBlack: #0b0b0c;      // Fondo principal (negro abismo, menos agresivo que #000 puro)
-$surfaceDark: #121214;    // Fondo secundario (footer, bloques de código, citas)
-$surfaceRaised: #1a1a1e;  // Hover sutil y bordes internos
-$borderIron: #2a2a30;     // Líneas divisorias (hierro oxidado/oscuro)
-$ashMuted: #7a7a85;       // Fechas, metadatos, subtítulos
-$boneText: #d6d6dc;       // Texto principal (blanco hueso, evita fatiga visual)
-$paleWhite: #f0f0f5;      // Títulos y énfasis fuerte
-$pureBlack: #000000;
+// Grays
+$black: #000;
+$darkerGray: #222;
+$darkGray: #333;
+$gray: #666;
+$lightGray: #eee;
+$white: #fff;
 
 // Font stacks
 $helvetica: Helvetica, Arial, sans-serif;
 $helveticaNeue: "Helvetica Neue", Helvetica, Arial, sans-serif;
 $georgia: Georgia, serif;
-$monospace: "Courier New", Courier, monospace;
 
 // Mobile breakpoints
 @mixin mobile {
