@@ -1,10 +1,8 @@
 ---
 layout: post
-title: "Void Sector Zero – Dead Space Enigma [2026]"
+title: "Lanzamiento del día: Void Sector Zero – Dead Space Enigma"
 description: "Recomendación disco death/thrash Dead Space Enigma de Void Sector Zero, supergrupo de metal extremo."
 ---
-
-## Lanzamiento del día: Void Sector Zero – Dead Space Enigma [2026]
 
 ![Void Sector Zero - Dead Space Enigma (cover)](https://f4.bcbits.com/img/a1565361750_2.jpg)
 
